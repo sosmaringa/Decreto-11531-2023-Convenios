@@ -1,5 +1,7 @@
 # Decreto nº 11.531, de 2023 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Decreto nº 11.531, de 16 de maio de 2023 (dispõe sobre convênios e contratos de repasse relativos às transferências de recursos da União, e sobre parcerias sem transferências de recursos, por meio da celebração de acordos de cooperação técnica ou de acordos de adesão) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Decreto-11531-2023-Convenios/
